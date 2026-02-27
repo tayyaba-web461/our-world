@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Open When Letters 💌</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="letters.css">
+</head>
+
+<body>
+    <button class="back-btn" onclick="goHome()">⬅ Back</button>
+
+<h1>Open When... 💌</h1>
+
+<div class="container">
+
+    <div class="envelope" onclick="openLetter('sad')">
+        Open when you are sad 💙
+    </div>
+
+    <div class="envelope" onclick="openLetter('miss')">
+        Open when you miss me 🌙
+    </div>
+
+    <div class="envelope" onclick="openLetter('proud')">
+        Open when you feel proud ✨
+    </div>
+
+    <div class="envelope" onclick="openLetter('angry')">
+        Open when you are angry 😠
+    </div>
+
+    <div class="envelope" onclick="openLetter('lonely')">
+        Open when you feel lonely 🌧️
+    </div>
+
+    <div class="envelope" onclick="openLetter('doubt')">
+        Open when you doubt yourself 🌙
+    </div>
+
+    <div class="envelope" onclick="openLetter('motivation')">
+        Open when you need motivation 🚀
+    </div>
+
+    <div class="envelope" onclick="openLetter('seeMe')">
+        Open when you want to see me 📸
+    </div>
+
+</div>
+
+<!-- POPUP -->
+<div class="popup" id="popup">
+    <div class="popup-content">
+
+        <span class="close-btn" onclick="closeLetter()">❌</span>
+
+        <img id="letterImage" src="">
+        <p class="letter-text" id="letterText"></p>
+
+        <div class="media-gallery" id="mediaGallery"></div>
+
+        <div class="like-section">
+            <span id="likeBtn" onclick="toggleLike()">🤍 Like</span>
+        </div>
+
+    </div>
+</div>
+
+<script src="letters.js"></script>
+</body>
+</html>

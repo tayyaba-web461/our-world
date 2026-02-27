@@ -1,0 +1,87 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+font-family: 'Georgia', serif;
+overflow:hidden;
+position:relative;
+
+/* Warm romantic gradient */
+background: linear-gradient(
+135deg,
+#e8c9a4 0%,
+#d9b38c 25%,
+#c89b6d 50%,
+#e3c29f 75%,
+#f1d6b8 100%
+);
+}
+
+/* Soft moving light effect */
+.light-overlay{
+position:absolute;
+width:300%;
+height:300%;
+background: radial-gradient(circle at 50% 50%, rgba(255,255,255,0.15), transparent 60%);
+animation: moveLight 12s ease-in-out infinite alternate;
+z-index:0;
+}
+
+@keyframes moveLight{
+0%{transform:translate(-10%, -10%);}
+100%{transform:translate(10%, 10%);}
+}
+
+.center-content{
+position:relative;
+z-index:2;
+text-align:center;
+max-width:600px;
+padding:40px;
+animation: fadeIn 2s ease;
+}
+
+@keyframes fadeIn{
+from{opacity:0; transform:translateY(20px);}
+to{opacity:1; transform:translateY(0);}
+}
+
+.main-title{
+font-size:52px;
+color:#3e2a1f;
+margin-bottom:25px;
+letter-spacing:2px;
+font-weight:600;
+}
+
+.sub-text{ 
+font-size:18px;
+color:#7a5c46;
+line-height:1.8;
+margin-bottom:40px;
+}
+
+.enter-link{
+display:inline-block;
+padding:14px 32px;
+border-radius:30px;
+background:#c89b6d;
+color:white;
+font-size:16px;
+text-decoration:none;
+transition:all 0.4s ease;
+box-shadow:0 8px 20px rgba(0,0,0,0.15);
+}
+
+.enter-link:hover{
+background:#b8875a;
+transform:scale(1.08);
+box-shadow:0 12px 25px rgba(0,0,0,0.25);
+}
